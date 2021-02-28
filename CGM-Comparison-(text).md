@@ -1,5 +1,5 @@
 <details>
-<summary>Available CGMs</summary>
+<summary>Available CGMs Table</summary>
 
 | CGM                        | Wear Time                          | Calibrations Required     | Warmup Period | Transmitter | Alerts and Trends                        | Data Sharing                         | Loopable                                                        | Receiver                                       | Approved Insertion Site              |
 | -------------------------- | ---------------------------------- | ------------------------- | ------------- | ----------- | ---------------------------------------- | ------------------------------------ | --------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------ |
